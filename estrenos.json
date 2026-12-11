@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-10T20:47Z",
+"actualizado": "2026-12-11T21:54Z",
 "mes": "2026-12",
 "plataformas": [
 {
@@ -7,12 +7,76 @@
 "nombre": "Netflix",
 "titulos": [
 {
-"t": "Krampus: Maldita Navidad",
-"y": 2015,
+"t": "En nombre de otro",
+"y": 2026,
 "tipo": "Película",
-"f": "2026-12-10",
-"img": "https://images.justwatch.com/poster/302285524/s166/krampus-maldita-navidad.jpg",
-"url": "https://www.justwatch.com/es/pelicula/krampus-maldita-navidad"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/359077130/s166/en-nombre-de-otro.jpg",
+"url": "https://www.justwatch.com/es/pelicula/en-nombre-de-otro"
+},
+{
+"t": "La Navidad pasada",
+"y": 2019,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/167475379/s166/last-christmas.jpg",
+"url": "https://www.justwatch.com/es/pelicula/last-christmas"
+},
+{
+"t": "La ciudad perdida",
+"y": 2022,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/280440842/s166/lost-city-of-d.jpg",
+"url": "https://www.justwatch.com/es/pelicula/lost-city-of-d"
+},
+{
+"t": "First Man (El primer hombre)",
+"y": 2018,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/99606409/s166/first-man-el-primer-hombre.jpg",
+"url": "https://www.justwatch.com/es/pelicula/first-man-el-primer-hombre"
+},
+{
+"t": "Un mal día",
+"y": 2026,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/349104755/s166/un-mal-dia.jpg",
+"url": "https://www.justwatch.com/es/pelicula/un-mal-dia"
+},
+{
+"t": "Amigos",
+"y": 2025,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/339907342/s166/friendship-2024.jpg",
+"url": "https://www.justwatch.com/es/pelicula/friendship-2024"
+},
+{
+"t": "Viene y va",
+"y": 2026,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/345567675/s166/in-waves.jpg",
+"url": "https://www.justwatch.com/es/pelicula/in-waves"
+},
+{
+"t": "Jean-Michel Basquiat",
+"y": 2026,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/357132966/s166/jean-michel-basquiat.jpg",
+"url": "https://www.justwatch.com/es/pelicula/jean-michel-basquiat"
+},
+{
+"t": "La patrulla canina: La película",
+"y": 2021,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/251640188/s166/paw-patrol-the-movie.jpg",
+"url": "https://www.justwatch.com/es/pelicula/paw-patrol-the-movie"
 },
 {
 "t": "Permafrost",
@@ -21,6 +85,14 @@
 "f": "2026-12-10",
 "img": "https://images.justwatch.com/poster/359044080/s166/permafrost-2026.jpg",
 "url": "https://www.justwatch.com/es/pelicula/permafrost-2026"
+},
+{
+"t": "Krampus: Maldita Navidad",
+"y": 2015,
+"tipo": "Película",
+"f": "2026-12-10",
+"img": "https://images.justwatch.com/poster/302285524/s166/krampus-maldita-navidad.jpg",
+"url": "https://www.justwatch.com/es/pelicula/krampus-maldita-navidad"
 },
 {
 "t": "Virtuosas",
@@ -87,20 +159,20 @@
 "url": "https://www.justwatch.com/es/pelicula/krishnarjuna"
 },
 {
-"t": "Hello Brother",
-"y": 1994,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/38900456/s166/hello-brother.jpg",
-"url": "https://www.justwatch.com/es/pelicula/hello-brother"
-},
-{
 "t": "Eduruleni Manishi",
 "y": 2001,
 "tipo": "Película",
 "f": "2026-12-09",
 "img": "https://images.justwatch.com/poster/333819362/s166/eduruleni-manishi.jpg",
 "url": "https://www.justwatch.com/es/pelicula/eduruleni-manishi"
+},
+{
+"t": "Hello Brother",
+"y": 1994,
+"tipo": "Película",
+"f": "2026-12-09",
+"img": "https://images.justwatch.com/poster/38900456/s166/hello-brother.jpg",
+"url": "https://www.justwatch.com/es/pelicula/hello-brother"
 },
 {
 "t": "Prisioneros",
@@ -199,20 +271,20 @@
 "url": "https://www.justwatch.com/es/pelicula/ultraman-la-pelicula-de-akio-jissoji"
 },
 {
-"t": "¿Quién mató a la viuda del banquero?",
-"y": 2026,
-"tipo": "Película",
-"f": "2026-12-04",
-"img": "https://images.justwatch.com/poster/358580439/s166/who-killed-the-bankers-widow.jpg",
-"url": "https://www.justwatch.com/es/pelicula/who-killed-the-bankers-widow"
-},
-{
 "t": "Enmienda XIV",
 "y": 2026,
 "tipo": "Película",
 "f": "2026-12-04",
 "img": "https://images.justwatch.com/poster/355561953/s166/14th.jpg",
 "url": "https://www.justwatch.com/es/pelicula/14th"
+},
+{
+"t": "¿Quién mató a la viuda del banquero?",
+"y": 2026,
+"tipo": "Película",
+"f": "2026-12-04",
+"img": "https://images.justwatch.com/poster/358580439/s166/who-killed-the-bankers-widow.jpg",
+"url": "https://www.justwatch.com/es/pelicula/who-killed-the-bankers-widow"
 },
 {
 "t": "Un golpe con estilo",
@@ -223,20 +295,20 @@
 "url": "https://www.justwatch.com/es/pelicula/un-golpe-con-estilo"
 },
 {
-"t": "El origen de Ultraman",
-"y": 2026,
-"tipo": "Película",
-"f": "2026-12-04",
-"img": "https://images.justwatch.com/poster/358565198/s166/el-origen-de-ultraman.jpg",
-"url": "https://www.justwatch.com/es/pelicula/el-origen-de-ultraman"
-},
-{
 "t": "Dos padres por desigual",
 "y": 2017,
 "tipo": "Película",
 "f": "2026-12-04",
 "img": "https://images.justwatch.com/poster/244074444/s166/dos-padres-por-desigual.jpg",
 "url": "https://www.justwatch.com/es/pelicula/dos-padres-por-desigual"
+},
+{
+"t": "El origen de Ultraman",
+"y": 2026,
+"tipo": "Película",
+"f": "2026-12-04",
+"img": "https://images.justwatch.com/poster/358565198/s166/el-origen-de-ultraman.jpg",
+"url": "https://www.justwatch.com/es/pelicula/el-origen-de-ultraman"
 },
 {
 "t": "Ghost (Más allá del amor)",
@@ -253,78 +325,6 @@
 "f": "2026-12-04",
 "img": "https://images.justwatch.com/poster/337909629/s166/the-bend-in-the-river.jpg",
 "url": "https://www.justwatch.com/es/pelicula/the-bend-in-the-river"
-},
-{
-"t": "Padres por desigual",
-"y": 2015,
-"tipo": "Película",
-"f": "2026-12-04",
-"img": "https://images.justwatch.com/poster/332009654/s166/guerra-de-papas.jpg",
-"url": "https://www.justwatch.com/es/pelicula/guerra-de-papas"
-},
-{
-"t": "Gharana Mogudu",
-"y": 1992,
-"tipo": "Película",
-"f": "2026-12-04",
-"img": "https://images.justwatch.com/poster/321418383/s166/gharana-mogudu.jpg",
-"url": "https://www.justwatch.com/es/pelicula/gharana-mogudu"
-},
-{
-"t": "Alluda Majaaka!",
-"y": 1995,
-"tipo": "Película",
-"f": "2026-12-04",
-"img": "https://images.justwatch.com/poster/318375751/s166/alluda-majaaka.jpg",
-"url": "https://www.justwatch.com/es/pelicula/alluda-majaaka"
-},
-{
-"t": "Diamante de sangre",
-"y": 2006,
-"tipo": "Película",
-"f": "2026-12-03",
-"img": "https://images.justwatch.com/poster/321040578/s166/diamante-de-sangre.jpg",
-"url": "https://www.justwatch.com/es/pelicula/diamante-de-sangre"
-},
-{
-"t": "Secretos",
-"y": 2026,
-"tipo": "Película",
-"f": "2026-12-03",
-"img": "https://images.justwatch.com/poster/358547630/s166/secrets-2026.jpg",
-"url": "https://www.justwatch.com/es/pelicula/secrets-2026"
-},
-{
-"t": "Saving Cherry",
-"y": 2026,
-"tipo": "Película",
-"f": "2026-12-03",
-"img": "https://images.justwatch.com/poster/358419499/s166/saving-cherry.jpg",
-"url": "https://www.justwatch.com/es/pelicula/saving-cherry"
-},
-{
-"t": "Las locuras de mi novia feminista",
-"y": 2026,
-"tipo": "Película",
-"f": "2026-12-03",
-"img": "https://images.justwatch.com/poster/358547332/s166/my-crazy-feminist-girlfriend.jpg",
-"url": "https://www.justwatch.com/es/pelicula/my-crazy-feminist-girlfriend"
-},
-{
-"t": "Gianmarco Soresi: God Forbid",
-"y": 2026,
-"tipo": "Película",
-"f": "2026-12-03",
-"img": "https://images.justwatch.com/poster/358451058/s166/gianmarco-soresi-god-forbid.jpg",
-"url": "https://www.justwatch.com/es/pelicula/gianmarco-soresi-god-forbid"
-},
-{
-"t": "Jão: Memorias póstumas",
-"y": 2026,
-"tipo": "Película",
-"f": "2026-12-03",
-"img": "https://images.justwatch.com/poster/358328656/s166/jao-memorias-postumas.jpg",
-"url": "https://www.justwatch.com/es/pelicula/jao-memorias-postumas"
 }
 ]
 },
@@ -333,12 +333,140 @@
 "nombre": "Prime Video",
 "titulos": [
 {
+"t": "4x4",
+"y": 2019,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/241737204/s166/4x4.jpg",
+"url": "https://www.justwatch.com/es/pelicula/4x4"
+},
+{
+"t": "El gólem de Limehouse",
+"y": 2017,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/25707760/s166/los-misteriosos-asesinatos-de-limehouse.jpg",
+"url": "https://www.justwatch.com/es/pelicula/los-misteriosos-asesinatos-de-limehouse"
+},
+{
+"t": "Los primeros Coral Reefers",
+"y": 2026,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/355507699/s166/los-primeros-coral-reefers.jpg",
+"url": "https://www.justwatch.com/es/pelicula/los-primeros-coral-reefers"
+},
+{
+"t": "Shtetel",
+"y": 2023,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/347576043/s166/shttl.jpg",
+"url": "https://www.justwatch.com/es/pelicula/shttl"
+},
+{
+"t": "Jayeshbhai Jordaar",
+"y": 2022,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/284024353/s166/jayeshbhai-jordaar.jpg",
+"url": "https://www.justwatch.com/es/pelicula/jayeshbhai-jordaar"
+},
+{
+"t": "Luna: Espíritu de una ballena",
+"y": 2007,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/244977939/s166/luna-spirit-of-the-whale.jpg",
+"url": "https://www.justwatch.com/es/pelicula/luna-spirit-of-the-whale"
+},
+{
+"t": "Madre Planta",
+"y": 2021,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/331954862/s166/madre-planta.jpg",
+"url": "https://www.justwatch.com/es/pelicula/madre-planta"
+},
+{
+"t": "Morning Tea",
+"y": 2010,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/139054423/s166/morning-tea.jpg",
+"url": "https://www.justwatch.com/es/pelicula/morning-tea"
+},
+{
+"t": "Big Safari Adventure",
+"y": 2026,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/354595226/s166/big-safari-adventure.jpg",
+"url": "https://www.justwatch.com/es/pelicula/big-safari-adventure"
+},
+{
+"t": "Titan Desert Almería 2026",
+"y": 2026,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/358152619/s166/titan-desert-almeria-2026.jpg",
+"url": "https://www.justwatch.com/es/pelicula/titan-desert-almeria-2026"
+},
+{
 "t": "Instinto básico",
 "y": 1992,
 "tipo": "Película",
 "f": "2026-12-10",
 "img": "https://images.justwatch.com/poster/246797139/s166/instinto-basico.jpg",
 "url": "https://www.justwatch.com/es/pelicula/instinto-basico"
+},
+{
+"t": "Noche estrellada: ruido marrón para un sueño profundo",
+"y": 2026,
+"tipo": "Película",
+"f": "2026-12-10",
+"img": "https://images.justwatch.com/poster/359084886/s166/noche-estrellada-ruido-marron-para-un-sueno-profundo.jpg",
+"url": "https://www.justwatch.com/es/pelicula/noche-estrellada-ruido-marron-para-un-sueno-profundo"
+},
+{
+"t": "El apartamento",
+"y": 1960,
+"tipo": "Película",
+"f": "2026-12-10",
+"img": "https://images.justwatch.com/poster/240783852/s166/el-apartamento.jpg",
+"url": "https://www.justwatch.com/es/pelicula/el-apartamento"
+},
+{
+"t": "Médium",
+"y": 2024,
+"tipo": "Película",
+"f": "2026-12-10",
+"img": "https://images.justwatch.com/poster/322180700/s166/oddity.jpg",
+"url": "https://www.justwatch.com/es/pelicula/oddity"
+},
+{
+"t": "Hoosiers: más que ídolos",
+"y": 1986,
+"tipo": "Película",
+"f": "2026-12-10",
+"img": "https://images.justwatch.com/poster/253586186/s166/hoosiers.jpg",
+"url": "https://www.justwatch.com/es/pelicula/hoosiers"
+},
+{
+"t": "Cuatro bodas y un funeral",
+"y": 1994,
+"tipo": "Película",
+"f": "2026-12-10",
+"img": "https://images.justwatch.com/poster/154473288/s166/cuatro-bodas-y-un-funeral.jpg",
+"url": "https://www.justwatch.com/es/pelicula/cuatro-bodas-y-un-funeral"
+},
+{
+"t": "Mother's Baby (La semilla)",
+"y": 2025,
+"tipo": "Película",
+"f": "2026-12-10",
+"img": "https://images.justwatch.com/poster/355259061/s166/mothers-baby.jpg",
+"url": "https://www.justwatch.com/es/pelicula/mothers-baby"
 },
 {
 "t": "Nayyi Navelli",
@@ -357,28 +485,20 @@
 "url": "https://www.justwatch.com/es/pelicula/not-afraid-of-happiness"
 },
 {
-"t": "Noche estrellada: ruido marrón para un sueño profundo",
-"y": 2026,
+"t": "Hansel y Gretel: Cazadores de brujas",
+"y": 2013,
 "tipo": "Película",
 "f": "2026-12-10",
-"img": "",
-"url": "https://www.justwatch.com/es/pelicula/noche-estrellada-ruido-marron-para-un-sueno-profundo"
+"img": "https://images.justwatch.com/poster/304997361/s166/hansel-y-gretel-cazadores-de-brujas.jpg",
+"url": "https://www.justwatch.com/es/pelicula/hansel-y-gretel-cazadores-de-brujas"
 },
 {
-"t": "Un puente lejano",
-"y": 1977,
+"t": "Año cero",
+"y": 2016,
 "tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/176676279/s166/un-puente-lejano.jpg",
-"url": "https://www.justwatch.com/es/pelicula/un-puente-lejano"
-},
-{
-"t": "Interestellar",
-"y": 2014,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/191589184/s166/interstellar.jpg",
-"url": "https://www.justwatch.com/es/pelicula/interstellar"
+"f": "2026-12-10",
+"img": "https://images.justwatch.com/poster/12391320/s166/ano-cero.jpg",
+"url": "https://www.justwatch.com/es/pelicula/ano-cero"
 },
 {
 "t": "Elvira, la reina de las tinieblas",
@@ -397,6 +517,22 @@
 "url": "https://www.justwatch.com/es/pelicula/un-cuento-de-navidad-1984"
 },
 {
+"t": "Scorpion",
+"y": 2026,
+"tipo": "Película",
+"f": "2026-12-09",
+"img": "https://images.justwatch.com/poster/356482740/s166/scorpion-2026.jpg",
+"url": "https://www.justwatch.com/es/pelicula/scorpion-2026"
+},
+{
+"t": "Interestellar",
+"y": 2014,
+"tipo": "Película",
+"f": "2026-12-09",
+"img": "https://images.justwatch.com/poster/191589184/s166/interstellar.jpg",
+"url": "https://www.justwatch.com/es/pelicula/interstellar"
+},
+{
 "t": "Sonic 3: La película",
 "y": 2024,
 "tipo": "Película",
@@ -405,20 +541,12 @@
 "url": "https://www.justwatch.com/es/pelicula/sonic-the-hedgehog-3"
 },
 {
-"t": "Misery",
-"y": 1990,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/9048030/s166/misery.jpg",
-"url": "https://www.justwatch.com/es/pelicula/misery"
-},
-{
-"t": "Scorpion",
+"t": "When Angels Fall",
 "y": 2026,
 "tipo": "Película",
 "f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/356482740/s166/scorpion-2026.jpg",
-"url": "https://www.justwatch.com/es/pelicula/scorpion-2026"
+"img": "https://images.justwatch.com/poster/356816718/s166/when-angels-fall.jpg",
+"url": "https://www.justwatch.com/es/pelicula/when-angels-fall"
 },
 {
 "t": "Salvador Puig Antich",
@@ -437,12 +565,12 @@
 "url": "https://www.justwatch.com/es/pelicula/detras-de-un-asesino"
 },
 {
-"t": "When Angels Fall",
-"y": 2026,
+"t": "Adiós mi concubina",
+"y": 1993,
 "tipo": "Película",
 "f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/356816718/s166/when-angels-fall.jpg",
-"url": "https://www.justwatch.com/es/pelicula/when-angels-fall"
+"img": "https://images.justwatch.com/poster/45112334/s166/farewell-my-concubine.jpg",
+"url": "https://www.justwatch.com/es/pelicula/farewell-my-concubine"
 },
 {
 "t": "Acoso Implacable",
@@ -461,12 +589,44 @@
 "url": "https://www.justwatch.com/es/pelicula/sky-hunter"
 },
 {
-"t": "Adiós mi concubina",
-"y": 1993,
+"t": "El pequeño Lord",
+"y": 1980,
 "tipo": "Película",
 "f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/45112334/s166/farewell-my-concubine.jpg",
-"url": "https://www.justwatch.com/es/pelicula/farewell-my-concubine"
+"img": "https://images.justwatch.com/poster/340598190/s166/el-pequeno-lord-1980.jpg",
+"url": "https://www.justwatch.com/es/pelicula/el-pequeno-lord-1980"
+},
+{
+"t": "La peor obra de navidad",
+"y": 2024,
+"tipo": "Película",
+"f": "2026-12-09",
+"img": "https://images.justwatch.com/poster/322709564/s166/the-best-christmas-pageant-ever-2024.jpg",
+"url": "https://www.justwatch.com/es/pelicula/the-best-christmas-pageant-ever-2024"
+},
+{
+"t": "Un puente lejano",
+"y": 1977,
+"tipo": "Película",
+"f": "2026-12-09",
+"img": "https://images.justwatch.com/poster/176676279/s166/un-puente-lejano.jpg",
+"url": "https://www.justwatch.com/es/pelicula/un-puente-lejano"
+},
+{
+"t": "a-ha: True North",
+"y": 2022,
+"tipo": "Película",
+"f": "2026-12-09",
+"img": "https://images.justwatch.com/poster/300718010/s166/a-ha-true-north.jpg",
+"url": "https://www.justwatch.com/es/pelicula/a-ha-true-north"
+},
+{
+"t": "Misery",
+"y": 1990,
+"tipo": "Película",
+"f": "2026-12-09",
+"img": "https://images.justwatch.com/poster/9048030/s166/misery.jpg",
+"url": "https://www.justwatch.com/es/pelicula/misery"
 },
 {
 "t": "¿Dónde vas, Habibi?",
@@ -485,172 +645,12 @@
 "url": "https://www.justwatch.com/es/pelicula/el-ojo-del-tigre"
 },
 {
-"t": "El pequeño Lord",
-"y": 1980,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/340598190/s166/el-pequeno-lord-1980.jpg",
-"url": "https://www.justwatch.com/es/pelicula/el-pequeno-lord-1980"
-},
-{
-"t": "Dr. Rictus",
-"y": 1992,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/304782132/s166/dr-rictus.jpg",
-"url": "https://www.justwatch.com/es/pelicula/dr-rictus"
-},
-{
-"t": "Hackers, piratas informáticos",
-"y": 1995,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/292388106/s166/hackers-piratas-informaticos.jpg",
-"url": "https://www.justwatch.com/es/pelicula/hackers-piratas-informaticos"
-},
-{
-"t": "La furia de los vikingos",
-"y": 1961,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/321125610/s166/la-furia-de-los-vikingos.jpg",
-"url": "https://www.justwatch.com/es/pelicula/la-furia-de-los-vikingos"
-},
-{
-"t": "Están todos bien",
-"y": 1990,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/11251819/s166/estan-todos-bien.jpg",
-"url": "https://www.justwatch.com/es/pelicula/estan-todos-bien"
-},
-{
-"t": "El fantasma del lago",
-"y": 2004,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/335780024/s166/el-fantasma-del-lago.jpg",
-"url": "https://www.justwatch.com/es/pelicula/el-fantasma-del-lago"
-},
-{
-"t": "a-ha: True North",
-"y": 2022,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/300718010/s166/a-ha-true-north.jpg",
-"url": "https://www.justwatch.com/es/pelicula/a-ha-true-north"
-},
-{
-"t": "La gran boda de Santa Claus",
-"y": 2004,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/179405724/s166/la-gran-boda-de-santa-claus.jpg",
-"url": "https://www.justwatch.com/es/pelicula/la-gran-boda-de-santa-claus"
-},
-{
-"t": "The Jump! WTF Experience",
-"y": 2016,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/320893934/s166/the-jump-wtf-experience.jpg",
-"url": "https://www.justwatch.com/es/pelicula/the-jump-wtf-experience"
-},
-{
-"t": "La peor obra de navidad",
-"y": 2024,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/322709564/s166/the-best-christmas-pageant-ever-2024.jpg",
-"url": "https://www.justwatch.com/es/pelicula/the-best-christmas-pageant-ever-2024"
-},
-{
-"t": "Carlos Monzón, el segundo juicio",
-"y": 1996,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/320631366/s166/carlos-monzon-el-segundo-juicio.jpg",
-"url": "https://www.justwatch.com/es/pelicula/carlos-monzon-el-segundo-juicio"
-},
-{
 "t": "Una jaula de grillos",
 "y": 1996,
 "tipo": "Película",
 "f": "2026-12-09",
 "img": "https://images.justwatch.com/poster/336156373/s166/una-jaula-de-grillos.jpg",
 "url": "https://www.justwatch.com/es/pelicula/una-jaula-de-grillos"
-},
-{
-"t": "Cowboy de medianoche",
-"y": 1969,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/331834750/s166/cowboy-de-medianoche.jpg",
-"url": "https://www.justwatch.com/es/pelicula/cowboy-de-medianoche"
-},
-{
-"t": "Cypress Hill: Insane in the Brain",
-"y": 2022,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/271920684/s166/cypress-hill-insane-in-the-brain.jpg",
-"url": "https://www.justwatch.com/es/pelicula/cypress-hill-insane-in-the-brain"
-},
-{
-"t": "Contacto sangriento",
-"y": 1988,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/8723744/s166/contacto-sangriento.jpg",
-"url": "https://www.justwatch.com/es/pelicula/contacto-sangriento"
-},
-{
-"t": "Los Super Guardaespaldas",
-"y": 1978,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/178910218/s166/los-super-guardaespaldas.jpg",
-"url": "https://www.justwatch.com/es/pelicula/los-super-guardaespaldas"
-},
-{
-"t": "Ace, el mejor amigo de la familia",
-"y": 2008,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/174392841/s166/ace-el-mejor-amigo-de-la-familia.jpg",
-"url": "https://www.justwatch.com/es/pelicula/ace-el-mejor-amigo-de-la-familia"
-},
-{
-"t": "Amor en defensa propia",
-"y": 2006,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/138658788/s166/amor-en-defensa-propia.jpg",
-"url": "https://www.justwatch.com/es/pelicula/amor-en-defensa-propia"
-},
-{
-"t": "Unlikely Harmony",
-"y": 2026,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/342177121/s166/unlikely-harmony.jpg",
-"url": "https://www.justwatch.com/es/pelicula/unlikely-harmony"
-},
-{
-"t": "El señor de los pingüinos",
-"y": 2024,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/334126061/s166/el-senor-de-los-pinguinos.jpg",
-"url": "https://www.justwatch.com/es/pelicula/el-senor-de-los-pinguinos"
-},
-{
-"t": "Road to Everest",
-"y": 2026,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/358987277/s166/road-to-everest.jpg",
-"url": "https://www.justwatch.com/es/pelicula/road-to-everest"
 }
 ]
 },
@@ -658,6 +658,14 @@
 "id": "dnp",
 "nombre": "Disney+",
 "titulos": [
+{
+"t": "Doctor Muerte contra Los Vengadores de Marvel",
+"y": 2026,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/359104386/s166/doctor-muerte-contra-los-vengadores-de-marvel.jpg",
+"url": "https://www.justwatch.com/es/pelicula/doctor-muerte-contra-los-vengadores-de-marvel"
+},
 {
 "t": "Un fuerte por Navidad: Un corto de Bob's Burgers",
 "y": 2026,
@@ -699,12 +707,20 @@
 "url": "https://www.justwatch.com/es/pelicula/el-senor-de-los-anillos-la-comunidad-del-anillo"
 },
 {
-"t": "Minority Report: Sentencia previa",
-"y": 2002,
+"t": "El señor de los anillos: El retorno del rey",
+"y": 2003,
 "tipo": "Película",
 "f": "2026-12-01",
-"img": "https://images.justwatch.com/poster/231584332/s166/minority-report.jpg",
-"url": "https://www.justwatch.com/es/pelicula/minority-report"
+"img": "https://images.justwatch.com/poster/139646249/s166/el-senor-de-los-anillos-el-retorno-del-rey.jpg",
+"url": "https://www.justwatch.com/es/pelicula/el-senor-de-los-anillos-el-retorno-del-rey"
+},
+{
+"t": "Jumanji",
+"y": 1995,
+"tipo": "Película",
+"f": "2026-12-01",
+"img": "https://images.justwatch.com/poster/35397726/s166/jumanji.jpg",
+"url": "https://www.justwatch.com/es/pelicula/jumanji"
 },
 {
 "t": "Hombres de negro",
@@ -715,12 +731,12 @@
 "url": "https://www.justwatch.com/es/pelicula/hombres-de-negro"
 },
 {
-"t": "El señor de los anillos: El retorno del rey",
-"y": 2003,
+"t": "Minority Report: Sentencia previa",
+"y": 2002,
 "tipo": "Película",
 "f": "2026-12-01",
-"img": "https://images.justwatch.com/poster/139646249/s166/el-senor-de-los-anillos-el-retorno-del-rey.jpg",
-"url": "https://www.justwatch.com/es/pelicula/el-senor-de-los-anillos-el-retorno-del-rey"
+"img": "https://images.justwatch.com/poster/231584332/s166/minority-report.jpg",
+"url": "https://www.justwatch.com/es/pelicula/minority-report"
 },
 {
 "t": "Jumanji: Bienvenidos a la jungla",
@@ -729,6 +745,14 @@
 "f": "2026-12-01",
 "img": "https://images.justwatch.com/poster/15683847/s166/jumanji-welcome-to-the-jungle.jpg",
 "url": "https://www.justwatch.com/es/pelicula/jumanji-welcome-to-the-jungle"
+},
+{
+"t": "Overlord",
+"y": 2018,
+"tipo": "Película",
+"f": "2026-12-01",
+"img": "https://images.justwatch.com/poster/324537562/s166/overlord.jpg",
+"url": "https://www.justwatch.com/es/pelicula/overlord"
 },
 {
 "t": "Aniquilación",
@@ -747,20 +771,12 @@
 "url": "https://www.justwatch.com/es/pelicula/el-senor-de-los-anillos-las-dos-torres"
 },
 {
-"t": "Jumanji",
-"y": 1995,
+"t": "Jumanji: Siguiente nivel",
+"y": 2019,
 "tipo": "Película",
 "f": "2026-12-01",
-"img": "https://images.justwatch.com/poster/35397726/s166/jumanji.jpg",
-"url": "https://www.justwatch.com/es/pelicula/jumanji"
-},
-{
-"t": "Overlord",
-"y": 2018,
-"tipo": "Película",
-"f": "2026-12-01",
-"img": "https://images.justwatch.com/poster/324537562/s166/overlord.jpg",
-"url": "https://www.justwatch.com/es/pelicula/overlord"
+"img": "https://images.justwatch.com/poster/302447618/s166/jumanji-siguiente-nivel.jpg",
+"url": "https://www.justwatch.com/es/pelicula/jumanji-siguiente-nivel"
 },
 {
 "t": "Sin compromiso",
@@ -769,14 +785,6 @@
 "f": "2026-12-01",
 "img": "https://images.justwatch.com/poster/145449705/s166/sin-compromiso.jpg",
 "url": "https://www.justwatch.com/es/pelicula/sin-compromiso"
-},
-{
-"t": "Jumanji: Siguiente nivel",
-"y": 2019,
-"tipo": "Película",
-"f": "2026-12-01",
-"img": "https://images.justwatch.com/poster/302447618/s166/jumanji-siguiente-nivel.jpg",
-"url": "https://www.justwatch.com/es/pelicula/jumanji-siguiente-nivel"
 },
 {
 "t": "Reporteras en guerra",
@@ -827,20 +835,20 @@
 "url": "https://www.justwatch.com/es/pelicula/gru-mi-villano-favorito"
 },
 {
-"t": "Los minions",
-"y": 2015,
-"tipo": "Película",
-"f": "2026-12-01",
-"img": "https://images.justwatch.com/poster/311452751/s166/los-minions.jpg",
-"url": "https://www.justwatch.com/es/pelicula/los-minions"
-},
-{
 "t": "Hombres de negro II",
 "y": 2002,
 "tipo": "Película",
 "f": "2026-12-01",
 "img": "https://images.justwatch.com/poster/86367867/s166/hombres-de-negro-ii.jpg",
 "url": "https://www.justwatch.com/es/pelicula/hombres-de-negro-ii"
+},
+{
+"t": "Los minions",
+"y": 2015,
+"tipo": "Película",
+"f": "2026-12-01",
+"img": "https://images.justwatch.com/poster/311452751/s166/los-minions.jpg",
+"url": "https://www.justwatch.com/es/pelicula/los-minions"
 },
 {
 "t": "Men in black 3",
@@ -881,324 +889,324 @@
 "nombre": "Filmin",
 "titulos": [
 {
-"t": "Jimpa",
+"t": "Jim Queen",
 "y": 2026,
 "tipo": "Película",
-"f": "2026-12-10",
-"img": "https://images.justwatch.com/poster/340671293/s166/jimpa.jpg",
-"url": "https://www.justwatch.com/es/pelicula/jimpa"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/345748506/s166/jim-queen.jpg",
+"url": "https://www.justwatch.com/es/pelicula/jim-queen"
 },
 {
-"t": "Mientras haya hombres",
-"y": 2002,
-"tipo": "Película",
-"f": "2026-12-10",
-"img": "https://images.justwatch.com/poster/83431682/s166/mientras-haya-hombres.jpg",
-"url": "https://www.justwatch.com/es/pelicula/mientras-haya-hombres"
-},
-{
-"t": "Despertar",
-"y": 2024,
-"tipo": "Película",
-"f": "2026-12-10",
-"img": "https://images.justwatch.com/poster/322706158/s166/reawakening.jpg",
-"url": "https://www.justwatch.com/es/pelicula/reawakening"
-},
-{
-"t": "El francotirador de Donbás",
-"y": 2022,
-"tipo": "Película",
-"f": "2026-12-10",
-"img": "https://images.justwatch.com/poster/301469562/s166/el-francotirador-de-donbass.jpg",
-"url": "https://www.justwatch.com/es/pelicula/el-francotirador-de-donbass"
-},
-{
-"t": "Secretos de confesión",
-"y": 2005,
-"tipo": "Película",
-"f": "2026-12-10",
-"img": "https://images.justwatch.com/poster/181048090/s166/secretos-de-confesion.jpg",
-"url": "https://www.justwatch.com/es/pelicula/secretos-de-confesion"
-},
-{
-"t": "The Arctic Convoy",
-"y": 2023,
-"tipo": "Película",
-"f": "2026-12-10",
-"img": "https://images.justwatch.com/poster/331843658/s166/the-arctic-convoy.jpg",
-"url": "https://www.justwatch.com/es/pelicula/the-arctic-convoy"
-},
-{
-"t": "Amerikanuak",
-"y": 2010,
-"tipo": "Película",
-"f": "2026-12-10",
-"img": "https://images.justwatch.com/poster/320491060/s166/amerikanuak.jpg",
-"url": "https://www.justwatch.com/es/pelicula/amerikanuak"
-},
-{
-"t": "Tres mares",
-"y": 2024,
-"tipo": "Película",
-"f": "2026-12-10",
-"img": "https://images.justwatch.com/poster/335681385/s166/three-mums.jpg",
-"url": "https://www.justwatch.com/es/pelicula/three-mums"
-},
-{
-"t": "The Devil's Garden",
-"y": 2025,
-"tipo": "Película",
-"f": "2026-12-10",
-"img": "https://images.justwatch.com/poster/343497362/s166/the-devils-garden.jpg",
-"url": "https://www.justwatch.com/es/pelicula/the-devils-garden"
-},
-{
-"t": "The Daughter of Both Women",
-"y": 2024,
-"tipo": "Película",
-"f": "2026-12-10",
-"img": "https://images.justwatch.com/poster/345673102/s166/the-daughter-of-both-women.jpg",
-"url": "https://www.justwatch.com/es/pelicula/the-daughter-of-both-women"
-},
-{
-"t": "Experimento Stuka",
-"y": 2018,
-"tipo": "Película",
-"f": "2026-12-10",
-"img": "https://images.justwatch.com/poster/320357591/s166/experimento-stuka.jpg",
-"url": "https://www.justwatch.com/es/pelicula/experimento-stuka"
-},
-{
-"t": "Mariupolis 2",
-"y": 2022,
-"tipo": "Película",
-"f": "2026-12-10",
-"img": "https://images.justwatch.com/poster/320420974/s166/mariupolis-2.jpg",
-"url": "https://www.justwatch.com/es/pelicula/mariupolis-2"
-},
-{
-"t": "Idénticas",
-"y": 2019,
-"tipo": "Película",
-"f": "2026-12-10",
-"img": "",
-"url": "https://www.justwatch.com/es/pelicula/identicas"
-},
-{
-"t": "Cuando termine la guerra",
-"y": 2023,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/315608355/s166/befrielsen.jpg",
-"url": "https://www.justwatch.com/es/pelicula/befrielsen"
-},
-{
-"t": "Tres avellanas para Cenicienta",
+"t": "Matar o no matar, éste es el problema",
 "y": 1973,
 "tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/308566963/s166/la-cenicienta-y-el-principe-tres-avellanas-para-cenicienta.jpg",
-"url": "https://www.justwatch.com/es/pelicula/la-cenicienta-y-el-principe-tres-avellanas-para-cenicienta"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/11165346/s166/matar-o-no-matar-este-es-el-problema.jpg",
+"url": "https://www.justwatch.com/es/pelicula/matar-o-no-matar-este-es-el-problema"
 },
 {
-"t": "Slow West",
-"y": 2015,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/11571920/s166/slow-west.jpg",
-"url": "https://www.justwatch.com/es/pelicula/slow-west"
-},
-{
-"t": "Fuera de temporada",
-"y": 2024,
-"tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/321644169/s166/out-of-season.jpg",
-"url": "https://www.justwatch.com/es/pelicula/out-of-season"
-},
-{
-"t": "El libro de las soluciones",
+"t": "Madame Clicquot, la gran dama del champagne",
 "y": 2023,
 "tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/313974540/s166/the-book-of-solutions.jpg",
-"url": "https://www.justwatch.com/es/pelicula/the-book-of-solutions"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/331841992/s166/widow-clicquot.jpg",
+"url": "https://www.justwatch.com/es/pelicula/widow-clicquot"
 },
 {
-"t": "Un plan perfecto",
-"y": 2015,
+"t": "Mundo futuro",
+"y": 1976,
 "tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/246956096/s166/un-plan-perfecto-2015.jpg",
-"url": "https://www.justwatch.com/es/pelicula/un-plan-perfecto-2015"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/11047308/s166/mundo-futuro.jpg",
+"url": "https://www.justwatch.com/es/pelicula/mundo-futuro"
 },
 {
-"t": "La sirena y el buzo",
-"y": 2009,
+"t": "Los centinelas",
+"y": 1986,
 "tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/320678841/s166/la-sirena-y-el-buzo.jpg",
-"url": "https://www.justwatch.com/es/pelicula/la-sirena-y-el-buzo"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/245340258/s166/dangerously-close.jpg",
+"url": "https://www.justwatch.com/es/pelicula/dangerously-close"
 },
 {
-"t": "Que la fiesta continue",
-"y": 2023,
+"t": "La mujer de paja",
+"y": 1964,
 "tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/322128586/s166/et-la-fete-continue.jpg",
-"url": "https://www.justwatch.com/es/pelicula/et-la-fete-continue"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/338732112/s166/la-mujer-de-paja.jpg",
+"url": "https://www.justwatch.com/es/pelicula/la-mujer-de-paja"
 },
 {
-"t": "Un atardecer en la Toscana",
-"y": 2019,
+"t": "Cita en St. Louis",
+"y": 1944,
 "tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/132711140/s166/un-atardecer-en-la-toscana.jpg",
-"url": "https://www.justwatch.com/es/pelicula/un-atardecer-en-la-toscana"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/233485037/s166/cita-en-san-luis.jpg",
+"url": "https://www.justwatch.com/es/pelicula/cita-en-san-luis"
 },
 {
-"t": "Nuestros días felices",
+"t": "Suspense",
+"y": 1961,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/243594029/s166/suspense.jpg",
+"url": "https://www.justwatch.com/es/pelicula/suspense"
+},
+{
+"t": "El guerrero americano",
+"y": 1985,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/336531574/s166/el-guerrero-americano.jpg",
+"url": "https://www.justwatch.com/es/pelicula/el-guerrero-americano"
+},
+{
+"t": "Dejad paso al mañana",
+"y": 1937,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/243967820/s166/dejad-paso-al-manana.jpg",
+"url": "https://www.justwatch.com/es/pelicula/dejad-paso-al-manana"
+},
+{
+"t": "Amor al primer mordisco",
+"y": 1979,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/340570937/s166/amor-al-primer-mordisco.jpg",
+"url": "https://www.justwatch.com/es/pelicula/amor-al-primer-mordisco"
+},
+{
+"t": "Humanoides del abismo",
+"y": 1980,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/254343309/s166/humanoides-del-abismo.jpg",
+"url": "https://www.justwatch.com/es/pelicula/humanoides-del-abismo"
+},
+{
+"t": "Mayor Dundee",
+"y": 1965,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/291271751/s166/mayor-dundee.jpg",
+"url": "https://www.justwatch.com/es/pelicula/mayor-dundee"
+},
+{
+"t": "Indiscreta",
+"y": 1958,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/192340835/s166/indiscreta.jpg",
+"url": "https://www.justwatch.com/es/pelicula/indiscreta"
+},
+{
+"t": "La carrera de la muerte del año 2000",
+"y": 1975,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/211972129/s166/la-carrera-de-la-muerte-del-ano-2000.jpg",
+"url": "https://www.justwatch.com/es/pelicula/la-carrera-de-la-muerte-del-ano-2000"
+},
+{
+"t": "El amante de Lady Chatterley",
+"y": 1981,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/10368138/s166/el-amante-de-lady-chatterley.jpg",
+"url": "https://www.justwatch.com/es/pelicula/el-amante-de-lady-chatterley"
+},
+{
+"t": "Estación Lunar 44",
 "y": 1990,
 "tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/311419485/s166/daddy-nostalgia.jpg",
-"url": "https://www.justwatch.com/es/pelicula/daddy-nostalgia"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/179414751/s166/estacion-lunar-44.jpg",
+"url": "https://www.justwatch.com/es/pelicula/estacion-lunar-44"
 },
 {
-"t": "Rancho",
-"y": 2021,
+"t": "El guerrero americano 2: La confrontación",
+"y": 1987,
 "tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/242985155/s166/rancho.jpg",
-"url": "https://www.justwatch.com/es/pelicula/rancho"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/336531651/s166/el-guerrero-americano-2-la-confrontacion.jpg",
+"url": "https://www.justwatch.com/es/pelicula/el-guerrero-americano-2-la-confrontacion"
 },
 {
-"t": "Camuflaje",
-"y": 2022,
+"t": "Combustión espontánea",
+"y": 1989,
 "tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/259942443/s166/camuflaje.jpg",
-"url": "https://www.justwatch.com/es/pelicula/camuflaje"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/340495274/s166/combustion-espontanea.jpg",
+"url": "https://www.justwatch.com/es/pelicula/combustion-espontanea"
 },
 {
-"t": "Mamá, mamá, mamá",
-"y": 2021,
+"t": "Witchboard: Juego diabólico",
+"y": 1986,
 "tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/168386178/s166/mama-mama-mama.jpg",
-"url": "https://www.justwatch.com/es/pelicula/mama-mama-mama"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/166579201/s166/witchboard.jpg",
+"url": "https://www.justwatch.com/es/pelicula/witchboard"
 },
 {
-"t": "Nacido campeón",
-"y": 2021,
+"t": "El beso mortal",
+"y": 1955,
 "tipo": "Película",
-"f": "2026-12-08",
-"img": "https://images.justwatch.com/poster/258587986/s166/nacido-campeon.jpg",
-"url": "https://www.justwatch.com/es/pelicula/nacido-campeon"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/30959646/s166/el-beso-mortal.jpg",
+"url": "https://www.justwatch.com/es/pelicula/el-beso-mortal"
 },
 {
-"t": "Mr. Leather",
-"y": 2019,
+"t": "Las aventuras de Buckaroo Banzai",
+"y": 1984,
 "tipo": "Película",
-"f": "2026-12-08",
-"img": "https://images.justwatch.com/poster/331769167/s166/mr-leather.jpg",
-"url": "https://www.justwatch.com/es/pelicula/mr-leather"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/191686465/s166/the-adventures-of-buckaroo-banzai-across-the-8th-dimension.jpg",
+"url": "https://www.justwatch.com/es/pelicula/the-adventures-of-buckaroo-banzai-across-the-8th-dimension"
 },
 {
-"t": "Más allá de la onda expansiva",
-"y": 2020,
+"t": "Coma",
+"y": 1978,
 "tipo": "Película",
-"f": "2026-12-08",
-"img": "https://images.justwatch.com/poster/248780877/s166/mas-alla-de-la-onda-expansiva.jpg",
-"url": "https://www.justwatch.com/es/pelicula/mas-alla-de-la-onda-expansiva"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/9662491/s166/coma.jpg",
+"url": "https://www.justwatch.com/es/pelicula/coma"
 },
 {
-"t": "Inseparable",
-"y": 2012,
+"t": "Un marido rico",
+"y": 1942,
 "tipo": "Película",
-"f": "2026-12-08",
-"img": "https://images.justwatch.com/poster/195289484/s166/inseparable-2012.jpg",
-"url": "https://www.justwatch.com/es/pelicula/inseparable-2012"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/306061529/s166/un-marido-rico.jpg",
+"url": "https://www.justwatch.com/es/pelicula/un-marido-rico"
 },
 {
-"t": "La mujer que sabía leer",
-"y": 2017,
+"t": "Días sin vida",
+"y": 1959,
 "tipo": "Película",
-"f": "2026-12-08",
-"img": "https://images.justwatch.com/poster/60773406/s166/le-semeur.jpg",
-"url": "https://www.justwatch.com/es/pelicula/le-semeur"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/146763085/s166/dias-sin-vida.jpg",
+"url": "https://www.justwatch.com/es/pelicula/dias-sin-vida"
 },
 {
-"t": "La Navidad olvidada",
-"y": 2019,
+"t": "Me enamoré de una bruja",
+"y": 1958,
 "tipo": "Película",
-"f": "2026-12-08",
-"img": "https://images.justwatch.com/poster/107953665/s166/snekker-andersen-og-julenissen-den-vesle-bygda-som-glomte-at-det-var-jul.jpg",
-"url": "https://www.justwatch.com/es/pelicula/snekker-andersen-og-julenissen-den-vesle-bygda-som-glomte-at-det-var-jul"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/99696829/s166/me-enamore-de-una-bruja.jpg",
+"url": "https://www.justwatch.com/es/pelicula/me-enamore-de-una-bruja"
 },
 {
-"t": "¡No nos gusta Capitán Morcilla!",
-"y": 2015,
+"t": "El nadador",
+"y": 1968,
 "tipo": "Película",
-"f": "2026-12-08",
-"img": "https://images.justwatch.com/poster/310415037/s166/no-nos-gusta-capitan-morcilla.jpg",
-"url": "https://www.justwatch.com/es/pelicula/no-nos-gusta-capitan-morcilla"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/179506855/s166/el-nadador.jpg",
+"url": "https://www.justwatch.com/es/pelicula/el-nadador"
 },
 {
-"t": "Una película sobre parejas",
-"y": 2021,
+"t": "Las raíces del cielo",
+"y": 1958,
 "tipo": "Película",
-"f": "2026-12-08",
-"img": "https://images.justwatch.com/poster/300732578/s166/una-pelicula-sobre-parejas.jpg",
-"url": "https://www.justwatch.com/es/pelicula/una-pelicula-sobre-parejas"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/43201049/s166/las-raices-del-cielo.jpg",
+"url": "https://www.justwatch.com/es/pelicula/las-raices-del-cielo"
 },
 {
-"t": "dunia y otros cuentos del mundo",
-"y": 2020,
+"t": "Contrato en Marsella",
+"y": 1974,
 "tipo": "Película",
-"f": "2026-12-08",
-"img": "https://images.justwatch.com/poster/302046787/s166/dunia-y-otros-cuentos-del-mundo.jpg",
-"url": "https://www.justwatch.com/es/pelicula/dunia-y-otros-cuentos-del-mundo"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/169037390/s166/contrato-en-marseille.jpg",
+"url": "https://www.justwatch.com/es/pelicula/contrato-en-marseille"
 },
 {
-"t": "Reyita",
-"y": 2008,
+"t": "Los cantos del bosque",
+"y": 2025,
 "tipo": "Película",
-"f": "2026-12-08",
-"img": "https://images.justwatch.com/poster/320431653/s166/reyita.jpg",
-"url": "https://www.justwatch.com/es/pelicula/reyita"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/358454613/s166/los-cantos-del-bosque.jpg",
+"url": "https://www.justwatch.com/es/pelicula/los-cantos-del-bosque"
 },
 {
-"t": "Fins al final. La muntanya russa de la Colla Joves",
-"y": 2021,
+"t": "La sombra de un gigante",
+"y": 1966,
 "tipo": "Película",
-"f": "2026-12-08",
-"img": "https://images.justwatch.com/poster/354706266/s166/fins-al-final-la-muntanya-russa-de-la-colla-joves.jpg",
-"url": "https://www.justwatch.com/es/pelicula/fins-al-final-la-muntanya-russa-de-la-colla-joves"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/191665726/s166/la-sombra-de-un-gigante.jpg",
+"url": "https://www.justwatch.com/es/pelicula/la-sombra-de-un-gigante"
 },
 {
-"t": "Detroit",
-"y": 2017,
+"t": "El regreso de la mosca",
+"y": 1959,
 "tipo": "Película",
-"f": "2026-12-07",
-"img": "https://images.justwatch.com/poster/123099983/s166/detroit.jpg",
-"url": "https://www.justwatch.com/es/pelicula/detroit"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/199994837/s166/el-regreso-de-la-mosca.jpg",
+"url": "https://www.justwatch.com/es/pelicula/el-regreso-de-la-mosca"
 },
 {
-"t": "Alabama Monroe",
-"y": 2012,
+"t": "Hallelujah the Hills",
+"y": 1963,
 "tipo": "Película",
-"f": "2026-12-07",
-"img": "https://images.justwatch.com/poster/10405598/s166/alabama-monroe.jpg",
-"url": "https://www.justwatch.com/es/pelicula/alabama-monroe"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/333660397/s166/hallelujah-the-hills.jpg",
+"url": "https://www.justwatch.com/es/pelicula/hallelujah-the-hills"
 },
 {
-"t": "Bodegón con fantasmas",
+"t": "El reto del samurái",
+"y": 1982,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/9388672/s166/el-reto-del-samurai.jpg",
+"url": "https://www.justwatch.com/es/pelicula/el-reto-del-samurai"
+},
+{
+"t": "Suez",
+"y": 1938,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/303957399/s166/suez.jpg",
+"url": "https://www.justwatch.com/es/pelicula/suez"
+},
+{
+"t": "Me hicieron un fugitivo",
+"y": 1947,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/140788881/s166/me-hicieron-un-fugitivo.jpg",
+"url": "https://www.justwatch.com/es/pelicula/me-hicieron-un-fugitivo"
+},
+{
+"t": "Asalto al Queen Mary",
+"y": 1966,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/45914056/s166/asalto-al-queen-mary.jpg",
+"url": "https://www.justwatch.com/es/pelicula/asalto-al-queen-mary"
+},
+{
+"t": "Suena el teléfono",
+"y": 1960,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/191732768/s166/bells-are-ringing.jpg",
+"url": "https://www.justwatch.com/es/pelicula/bells-are-ringing"
+},
+{
+"t": "La moños",
+"y": 1997,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/320631908/s166/la-monos.jpg",
+"url": "https://www.justwatch.com/es/pelicula/la-monos"
+},
+{
+"t": "What a Feeling",
 "y": 2024,
 "tipo": "Película",
-"f": "2026-12-07",
-"img": "https://images.justwatch.com/poster/330702030/s166/bodegon-con-fantasmas.jpg",
-"url": "https://www.justwatch.com/es/pelicula/bodegon-con-fantasmas"
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/323471907/s166/what-a-feeling.jpg",
+"url": "https://www.justwatch.com/es/pelicula/what-a-feeling"
 }
 ]
 },
@@ -1206,6 +1214,38 @@
 "id": "mxx",
 "nombre": "HBO Max",
 "titulos": [
+{
+"t": "Prácticamente magia 2",
+"y": 2026,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/355416813/s166/practical-magic-2.jpg",
+"url": "https://www.justwatch.com/es/pelicula/practical-magic-2"
+},
+{
+"t": "Leche caliente",
+"y": 2025,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/334172516/s166/hot-milk-2025.jpg",
+"url": "https://www.justwatch.com/es/pelicula/hot-milk-2025"
+},
+{
+"t": "Una Noche en los Siete Reinos",
+"y": 2025,
+"tipo": "Película",
+"f": "2026-12-11",
+"img": "https://images.justwatch.com/poster/340407692/s166/una-noche-en-los-siete-reinos.jpg",
+"url": "https://www.justwatch.com/es/pelicula/una-noche-en-los-siete-reinos"
+},
+{
+"t": "Una buena persona",
+"y": 2023,
+"tipo": "Película",
+"f": "2026-12-10",
+"img": "https://images.justwatch.com/poster/306711067/s166/a-good-person.jpg",
+"url": "https://www.justwatch.com/es/pelicula/a-good-person"
+},
 {
 "t": "Ahora me ves…",
 "y": 2013,
@@ -1223,20 +1263,28 @@
 "url": "https://www.justwatch.com/es/pelicula/ahora-me-ves-2"
 },
 {
-"t": "Una buena persona",
-"y": 2023,
+"t": "Liga de la Justicia",
+"y": 2017,
 "tipo": "Película",
 "f": "2026-12-10",
-"img": "https://images.justwatch.com/poster/306711067/s166/a-good-person.jpg",
-"url": "https://www.justwatch.com/es/pelicula/a-good-person"
+"img": "https://images.justwatch.com/poster/48505066/s166/liga-de-la-justicia.jpg",
+"url": "https://www.justwatch.com/es/pelicula/liga-de-la-justicia"
 },
 {
-"t": "Lomu: The Lost Tapes",
-"y": 2024,
+"t": "El hombre de acero",
+"y": 2013,
 "tipo": "Película",
-"f": "2026-12-09",
-"img": "https://images.justwatch.com/poster/322686764/s166/lomu-the-lost-tapes.jpg",
-"url": "https://www.justwatch.com/es/pelicula/lomu-the-lost-tapes"
+"f": "2026-12-10",
+"img": "https://images.justwatch.com/poster/75202805/s166/el-hombre-de-acero.jpg",
+"url": "https://www.justwatch.com/es/pelicula/el-hombre-de-acero"
+},
+{
+"t": "Ira de titanes",
+"y": 2012,
+"tipo": "Película",
+"f": "2026-12-10",
+"img": "https://images.justwatch.com/poster/162234614/s166/ira-de-titanes.jpg",
+"url": "https://www.justwatch.com/es/pelicula/ira-de-titanes"
 },
 {
 "t": "El partido que cambió el tenis",
@@ -1245,6 +1293,14 @@
 "f": "2026-12-09",
 "img": "https://images.justwatch.com/poster/355844435/s166/the-match-that-changed-tennis.jpg",
 "url": "https://www.justwatch.com/es/pelicula/the-match-that-changed-tennis"
+},
+{
+"t": "Lomu: The Lost Tapes",
+"y": 2024,
+"tipo": "Película",
+"f": "2026-12-09",
+"img": "https://images.justwatch.com/poster/322686764/s166/lomu-the-lost-tapes.jpg",
+"url": "https://www.justwatch.com/es/pelicula/lomu-the-lost-tapes"
 },
 {
 "t": "Un puente hacia Terabithia",
@@ -1389,20 +1445,20 @@
 "url": "https://www.justwatch.com/es/pelicula/fraggle-rock-a-holiday-gift"
 },
 {
-"t": "Minority Report: Sentencia previa",
-"y": 2002,
-"tipo": "Película",
-"f": "2026-12-01",
-"img": "https://images.justwatch.com/poster/231584332/s166/minority-report.jpg",
-"url": "https://www.justwatch.com/es/pelicula/minority-report"
-},
-{
 "t": "Hombres de negro",
 "y": 1997,
 "tipo": "Película",
 "f": "2026-12-01",
 "img": "https://images.justwatch.com/poster/300781748/s166/hombres-de-negro.jpg",
 "url": "https://www.justwatch.com/es/pelicula/hombres-de-negro"
+},
+{
+"t": "Minority Report: Sentencia previa",
+"y": 2002,
+"tipo": "Película",
+"f": "2026-12-01",
+"img": "https://images.justwatch.com/poster/231584332/s166/minority-report.jpg",
+"url": "https://www.justwatch.com/es/pelicula/minority-report"
 }
 ]
 }
